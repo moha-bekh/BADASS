@@ -1,0 +1,546 @@
+{
+    "auto_close": true,
+    "auto_open": false,
+    "auto_start": false,
+    "drawing_grid_size": 25,
+    "grid_size": 75,
+    "name": "P3.gns3project",
+    "project_id": "9773a0e4-c7c1-40c4-9d8c-30fa6c64bdb4",
+    "revision": 9,
+    "scene_height": 1000,
+    "scene_width": 2000,
+    "show_grid": false,
+    "show_interface_labels": true,
+    "show_layers": false,
+    "snap_to_grid": false,
+    "supplier": null,
+    "topology": {
+        "computes": [],
+        "drawings": [],
+        "links": [
+            {
+                "filters": {},
+                "link_id": "b5834145-10bc-4f11-aff4-18b16b8e53af",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": -72,
+                            "y": 34
+                        },
+                        "node_id": "ae4892eb-f532-4075-8941-55ef02d5f3c0",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": 77,
+                            "y": 12
+                        },
+                        "node_id": "c95bb999-40e2-4255-91de-3d1ef4a8d60c",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "952d34c9-481e-4f1c-971d-fea209b475d3",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth1",
+                            "x": -15,
+                            "y": 81
+                        },
+                        "node_id": "ae4892eb-f532-4075-8941-55ef02d5f3c0",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": 50,
+                            "y": -34
+                        },
+                        "node_id": "5522d65a-6dad-450a-b56a-4789c88f1a79",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "47da3f18-5c07-4f94-a0e9-a167b52000ff",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 2,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth2",
+                            "x": 105,
+                            "y": 41
+                        },
+                        "node_id": "ae4892eb-f532-4075-8941-55ef02d5f3c0",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": -61,
+                            "y": -1
+                        },
+                        "node_id": "0f1332e3-5da0-4f92-85ab-57d06610d6cb",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "e4a222a2-97f0-45eb-8d1a-8c416c7b6a5e",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth1",
+                            "x": -20,
+                            "y": 80
+                        },
+                        "node_id": "c95bb999-40e2-4255-91de-3d1ef4a8d60c",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": -21,
+                            "y": -47
+                        },
+                        "node_id": "6741897f-ab89-4864-bef5-55be2f73a1ad",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "d1bd8b55-00e2-4059-ba6e-5e293da4a6c8",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth1",
+                            "x": -22,
+                            "y": 80
+                        },
+                        "node_id": "5522d65a-6dad-450a-b56a-4789c88f1a79",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": 50,
+                            "y": -45
+                        },
+                        "node_id": "744d33af-f723-4c0a-b921-c7c9112b3359",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "ce03157f-a52e-4e81-8056-730833590337",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth1",
+                            "x": 53,
+                            "y": 74
+                        },
+                        "node_id": "0f1332e3-5da0-4f92-85ab-57d06610d6cb",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": 55,
+                            "y": -44
+                        },
+                        "node_id": "797de27a-cd39-40f3-a473-451f0d17055f",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            }
+        ],
+        "nodes": [
+            {
+                "compute_id": "local",
+                "console": 5000,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "p3-router-mbekheir-1",
+                    "x": -41,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "p3-router-mbekheir-1",
+                "node_id": "ae4892eb-f532-4075-8941-55ef02d5f3c0",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 3,
+                    "aux": 5001,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "d3a5b49ee7a4d427ba0da1340e942c202f499986d8fe5bb2cf7e56f27990625f",
+                    "environment": "LOOPBACK_IP=1.1.1.1/32",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "p3-router-mbekheir:latest",
+                    "mac_address": "02:42:48:92:eb:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "059b3663-a879-464d-85ab-44ef0cf25ed4",
+                "width": 65,
+                "x": 73,
+                "y": -284,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5002,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "p3-router-mbekheir-2",
+                    "x": -79,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "p3-router-mbekheir-2",
+                "node_id": "c95bb999-40e2-4255-91de-3d1ef4a8d60c",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 2,
+                    "aux": 5003,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "b73d27f5f1460965970efc70f7d485c39bda571885afa94a72bbeeff49111256",
+                    "environment": "LOOPBACK_IP=1.1.1.2/32",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "p3-router-mbekheir:latest",
+                    "mac_address": "02:42:5b:b9:99:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "059b3663-a879-464d-85ab-44ef0cf25ed4",
+                "width": 65,
+                "x": -152,
+                "y": -127,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5004,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "p3-router-mbekheir-3",
+                    "x": -42,
+                    "y": 38
+                },
+                "locked": false,
+                "name": "p3-router-mbekheir-3",
+                "node_id": "5522d65a-6dad-450a-b56a-4789c88f1a79",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 2,
+                    "aux": 5005,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "98b229b1f871d8bee8ca6ec63607d15deff18dc7f62e2929959f0bfd9bf9d136",
+                    "environment": "LOOPBACK_IP=1.1.1.3/32",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "p3-router-mbekheir:latest",
+                    "mac_address": "02:42:22:d6:5a:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "059b3663-a879-464d-85ab-44ef0cf25ed4",
+                "width": 65,
+                "x": 73,
+                "y": -127,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5006,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "p3-router-mbekheir-4",
+                    "x": 6,
+                    "y": -41
+                },
+                "locked": false,
+                "name": "p3-router-mbekheir-4",
+                "node_id": "0f1332e3-5da0-4f92-85ab-57d06610d6cb",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 2,
+                    "aux": 5007,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "f34769285df47f75dfae35b8267116178abccf778e71e24015269d04d9133ee8",
+                    "environment": "LOOPBACK_IP=1.1.1.3/32",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "p3-router-mbekheir:latest",
+                    "mac_address": "02:42:13:32:e3:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "059b3663-a879-464d-85ab-44ef0cf25ed4",
+                "width": 65,
+                "x": 299,
+                "y": -127,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5008,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "p3-host-mbekheir-1",
+                    "x": -32,
+                    "y": 72
+                },
+                "locked": false,
+                "name": "p3-host-mbekheir-1",
+                "node_id": "6741897f-ab89-4864-bef5-55be2f73a1ad",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5009,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "869755d762e7d54e3ace939f0d8d386d244ec921f1d354e14286164a8759675b",
+                    "environment": null,
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "p3-host-mbekheir:latest",
+                    "mac_address": "02:42:41:89:7f:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "7a225876-51ce-4fee-a34d-5ab44baaec5e",
+                "width": 65,
+                "x": -152,
+                "y": 81,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5010,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "p3-host-mbekheir-2",
+                    "x": -37,
+                    "y": 72
+                },
+                "locked": false,
+                "name": "p3-host-mbekheir-2",
+                "node_id": "744d33af-f723-4c0a-b921-c7c9112b3359",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5011,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "d157189714efb1584132a16c91708be41560904743786e52379119dd30e8ccd4",
+                    "environment": null,
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "p3-host-mbekheir:latest",
+                    "mac_address": "02:42:4d:33:af:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "7a225876-51ce-4fee-a34d-5ab44baaec5e",
+                "width": 65,
+                "x": 73,
+                "y": 81,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5012,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "p3-host-mbekheir-3",
+                    "x": -36,
+                    "y": 71
+                },
+                "locked": false,
+                "name": "p3-host-mbekheir-3",
+                "node_id": "797de27a-cd39-40f3-a473-451f0d17055f",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5013,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "72ba5a0368484ac8eb9b3559f21c70b4e0d7842890deb17249c92e2d4ab10d1c",
+                    "environment": null,
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "p3-host-mbekheir:latest",
+                    "mac_address": "02:42:7d:e2:7a:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "7a225876-51ce-4fee-a34d-5ab44baaec5e",
+                "width": 65,
+                "x": 299,
+                "y": 81,
+                "z": 1
+            }
+        ]
+    },
+    "type": "topology",
+    "variables": null,
+    "version": "2.2.59",
+    "zoom": 100
+}

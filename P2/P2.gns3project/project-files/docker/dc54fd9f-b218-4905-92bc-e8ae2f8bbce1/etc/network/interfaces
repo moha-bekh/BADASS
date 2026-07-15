@@ -1,0 +1,5 @@
+auto eth0
+iface eth0 inet manual
+    up ip addr flush dev eth0
+    up ip addr add 20.1.1.1/24 dev eth0
+    up ip link set dev eth0 up
