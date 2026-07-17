@@ -1,5 +1,8 @@
 FROM alpine:latest
 
-RUN apk update && apk add --no-cache bash udev
+COPY scripts/configure_host.sh /usr/local/bin/configure_host.sh
 
-CMD ["/bin/bash"]
+RUN apk update && apk add --no-cache bash udev \
+		&& chmod +x /usr/local/bin/configure_host.sh
+
+ENTRYPOINT ["/usr/local/bin/configure_host.sh"]
